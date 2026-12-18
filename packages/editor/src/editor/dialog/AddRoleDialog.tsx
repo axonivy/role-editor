@@ -42,7 +42,7 @@ export const AddRoleDialog = ({ table, children }: { table: Table<DataTableFeatu
           <TooltipContent>{shortcut.label}</TooltipContent>
         </Tooltip>
       </TooltipProvider>
-      <DialogContent onCloseAutoFocus={e => e.preventDefault()}>
+      <DialogContent finalFocus={false}>
         <AddDialogContent table={table} closeDialog={() => onOpenChange(false)} />
       </DialogContent>
     </Dialog>
